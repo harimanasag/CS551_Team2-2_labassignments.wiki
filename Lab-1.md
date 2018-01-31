@@ -28,10 +28,10 @@ Installed android studio successfully and created the hello world app in android
 
 Source code is available in source folder
 ***Screenshot of Hello world app in amulator:***
-![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%201/Documentation/Helloworld1.png)
+![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%201/Documentation/Helloworldlab1.PNG)
 
 ***Screenshot of Hello world app in menu:***
-![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%201/Documentation/Helloworld2.png)
+![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%201/Documentation/Helloworldlab2.PNG)
 
 **Task2: Creation of Github account Repository**
 
