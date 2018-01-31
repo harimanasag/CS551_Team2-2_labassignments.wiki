@@ -70,7 +70,7 @@ Team member1: 50% of the code
 Team member2: 50% of the code
 
 **Please find the Wiki link of Team member2:**
-https://github.com/sreenagasayana/CS5551_Team2-2_Lab1/wiki/Lab1-Assignment-Submission-of-Team2-2
+https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/wiki/Lab1-Assignment-Submission-of-Team2-2
 
 **References:**
 https://developer.android.com/training/basics/firstapp/creating-project.html
