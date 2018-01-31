@@ -49,9 +49,7 @@ https://github.com/harimanasag/CS551_Team2-2_labassignments
 ***Burndown graphs***
 ![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%201/Documentation/Milestone%201.PNG)
 
-
 ![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%201/Documentation/Milestone%202.PN)
-
 
 ![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%201/Documentation/Milestone%203.PNG)
 
@@ -66,7 +64,9 @@ Screenshot of the UML class diagram of Bank ATM created using Creatly Tool.
 ![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%201/Documentation/ATM_Team2-2.jpg)
 
 **Responsibilities**
+
 Team member1: 50% of the code
+
 Team member2: 50% of the code
 
 **Please find the Wiki link of Team member2:**
