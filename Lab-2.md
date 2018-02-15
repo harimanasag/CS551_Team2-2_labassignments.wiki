@@ -92,7 +92,7 @@ Created About Page and briefly described about our project idea in the about pag
 ![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%202/Documentation/About%20page.PNG)
 
 Created Contact page and displayed team members contact details:
-![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%202/Documentation/Contact%20page.PNG)
+![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%202/Documentation/Contact.PNG)
 
 
 **Task4:User Interface**
