@@ -50,6 +50,7 @@ Team member1: Worked on Requirements 1,3,4
 Team member2: Worked on Requirements 2,5,6.
 
 **Please find the Wiki link of Team member2:**                                                                  
+https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/wiki/Lab3
 
-
-**References:**                                                                         
+**References:** 
+https://www.youtube.com/watch?v=VFS-wfz9Nb4                                                                        
