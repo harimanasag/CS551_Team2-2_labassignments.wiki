@@ -23,27 +23,39 @@ This Repository is created for the fulfillment of course: Advanced Software Engi
 **Task for Lab2:**                                                                                
 Create an Android Application and it needs to satisfy below mentioned requirements.                                  
 
+***
 
 **Requirement 1:**                                                                                                                                          
 To create Login and Registration activities and the application must have a sign up and login activities. Successful login must take the user to the application main activity:
 Achieved the above requirement and screenshot is provided for the same
-                                                                          
+![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%203/Documentation/Screen%20Shot%202018-02-28%20at%2011.24.15%20PM.png)                                                    
+
+***
 
 **Requirement 2:**                                                                                                                                                                        
 OAuth Login: As part of login activity implemented the OAuth 2.0 service provided by the Social Network Service provider. We have implemented Facebook login.
 
+***
 
 **Requirement 3**                                                                    
 Used Google Watson Visual API and achieved camera and visual recognition activity.
 
+***
+
 **Requirement 4**                                                                    
 Storage: Used Firebase Real time storage services for storing the registered data of a user
+
+***
 
 **Requirement 5**                                                                    
 Features: Used camera (any of the smart phone hardware features)
 
+***
+
 **Requirement 6**                                                                    
 User Interface: Designed UI with good UI practices and transitions between two activities.
+
+***
 
 **Responsibilities**                                                                                     
 Team member1: Worked on Requirements 1,3,4
