@@ -20,7 +20,7 @@ MyGithub
 
 This Repository is created for the fulfillment of course: Advanced Software Engineering CS-5551 Lab tutorials
 
-*Task for Lab4:**  
+*Task for Lab4:*  
                                                                               
 To complete the following requirements with Ionic Framework                                
 
