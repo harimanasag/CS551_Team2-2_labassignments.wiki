@@ -133,6 +133,11 @@ On click on Buy now for $25, the page is directed to paypal page.
 On click of continue and successful login credentials the below success page is displayed.
 ![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%205/Documentation/paypal%20sucess%20html.PNG)
 
+If any error occured during transaction the following page is displayed.
+![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%205/Documentation/err.PNG)
+
+On click of Back to home button, page is navigated to login page.
+
 Adding the screenshots of developers.paypal account Creation and credentials.                                                                             
 
 ![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%205/Documentation/paypal%20generated%20api.PNG)
