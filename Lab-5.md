@@ -119,9 +119,10 @@ Please find the screenshot below:
 
 ***
 
-**Task 4:**
+**Task 4:**                                                              
 Node Module:                                                                                                                                                           
-**Use at least one useful node module related to your project**                                                    
+**Use at least one useful node module related to your project**                                                                                         
+![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%205/Documentation/install%20paypal.PNG) 
 
 We have implemented PayPal for payment gateway for purchase of recipe book.                                     
 ![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%205/Documentation/homepage.PNG)
@@ -132,9 +133,7 @@ On click on Buy now for $25, the page is directed to paypal page.
 On click of continue and successful login credentials the below success page is displayed.
 ![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%205/Documentation/paypal%20sucess%20html.PNG)
 
-Adding the screenshots of developers.paypal account Creation and credentials.                                        
-
-![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%205/Documentation/install%20paypal.PNG)                                      
+Adding the screenshots of developers.paypal account Creation and credentials.                                                                             
 
 ![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%205/Documentation/paypal%20generated%20api.PNG)
 
