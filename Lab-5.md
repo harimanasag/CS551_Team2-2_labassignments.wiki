@@ -73,9 +73,6 @@ Please find the screen shot below:
 Below screen shot represents the user data stored once entered in the registration page.                
 ![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%205/Documentation/mlab%20user%20credentials.PNG)
 
-Attached the screenshot of sandbox MongoDB deployment.
-![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%205/Documentation/mlab%20deployment.PNG)
-
 
 ***
 
