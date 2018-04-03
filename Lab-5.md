@@ -110,6 +110,9 @@ Final option is deleting the data from the database. Once the recipe name is ent
 If there is a mismatch in the recipe name then the following popup appears.                                     
 ![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%205/Documentation/delete%20error.PNG)
 
+On running the application through command prompt as `node app.js` application is listening to http://localhost:3000
+Please find the screenshot below:                                                                           
+![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%205/Documentation/cmd%20output.PNG)
 
 ***
 
@@ -123,7 +126,15 @@ We have implemented PayPal for payment gateway for purchase of recipe book.
 On click on Buy now for $25, the page is directed to paypal page.                                              
 ![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%205/Documentation/papypoal%20successful%20login.PNG)
 
+On click of continue and successful login credentials the below success page is displayed.
 ![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%205/Documentation/paypal%20sucess%20html.PNG)
+
+Adding the screenshots of developers.paypal account Creation and credentials.                                        
+![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%205/Documentation/paypal%20generated%20api.PNG)
+
+![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%205/Documentation/paypal%20sandbox.PNG)
+
+![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%205/Documentation/initial%20sandbox%20screen.PNG)
 
 **Responsibilities**                                                                                     
 Team member1: Worked on Requirements            
