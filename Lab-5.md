@@ -35,7 +35,7 @@ Create a client-server application having
 
 ***
 
-Task 1:                             
+**Task 1:**                             
 Login and Registration Pages.
 
 Created a login and registration page successfully. Once the data is entered in the registration page (satisfying all the conditions like email should consist of @ and . password and confirm password must match), the data is stored in mlab account under userCredentials.
@@ -51,6 +51,32 @@ Once the registration is successful the following popup displays and the page is
 User details are stored in mLab account.                                                
 Please find the screen shot below:                                                                             
 ![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%205/Documentation/mlab%20user%20credentials.PNG)
+
+
+***
+
+**Task 2**
+Database
+
+Created a account in mLab and generated a sandbox in which created two collection naming userCredentials and recipedetails.                                                             
+
+Please find the screen shots below:                                                               
+![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%205/Documentation/mlab%20deployment.PNG)
+
+![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%205/Documentation/mlab%20collections.PNG)
+
+Once the details are added from the home page, the data is saved in the recipedetails.                                 
+Please find the screen shot below:                                   
+![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%205/Documentation/mlab%20recipedetails.PNG)
+
+Below screen shot represents the user data stored once entered in the registration page.                
+![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%205/Documentation/mlab%20user%20credentials.PNG)
+
+
+***
+
+**Task 3**
+
 
 **Responsibilities**                                                                                     
 Team member1: Worked on Requirements            
