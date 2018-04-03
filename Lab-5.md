@@ -102,6 +102,17 @@ Please find the screen shot below:
 If the entered recipe name is not matched with the stored name then the following popup appears.
 ![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%205/Documentation/delete%20error.PNG)
 
+Final option is deleting the data from the database. Once the recipe name is entered in the text box below Delete recipe from DB and on click of Delete the button the data is deleted from the data base and the folowing popup appears.
+![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%205/Documentation/delete.PNG)
+
+![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%205/Documentation/Delete%20popup.PNG)
+
+If there is a mismatch in the recipe name then the following popup appears.                                     
+![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%205/Documentation/delete%20error.PNG)
+
+
+***
+
 
 **Responsibilities**                                                                                     
 Team member1: Worked on Requirements            
