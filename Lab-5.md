@@ -28,7 +28,7 @@ Create a client-server application having
 **2.Database**                                                 
   Create MongoDB collections related to your project. For example: storing user details/results etc. to demonstrate create/update/delete operations                                                      
 **3.Home page**                                                                                                           
-  Use custom REST services for CRUD operation in MongoDB for one of the use casesrelated to your project
+  Use custom REST services for CRUD operation in MongoDB for one of the use casesrelated to your project                  
 **4.Node Module**                                                                                                              
   Use at least one useful node module related to your project                             
 
