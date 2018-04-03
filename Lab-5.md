@@ -52,34 +52,6 @@ User details are stored in mLab account.
 Please find the screen shot below:                                                                             
 ![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%205/Documentation/mlab%20user%20credentials.PNG)
 
-Code Snippet:
-
-`mongoose.connect(url,function(err,db){
-    console.log('connected');
-});`
-
-`registerUser : function(formData){
-      return $http.post('/UserRoute/addNewUser',formData);
-    },`
-
-`$scope.login = function(loginForm){
-    localStorage.setItem('myVal',true);
-    console.log(loginForm);
-    if(loginForm == undefined){
-      $scope.errorMessage = "Inavlid Email ID or Password";
-    }else{
-      mainService.checkCredentials(loginForm).success(function(data){
-        console.log(data);
-        if(loginForm.eMail == data.eMail && loginForm.pwd == data.pwd){
-          document.getElementsByClassName('navStyle')[0].style.display="block";
-          $location.path("/homepage");
-        }else{
-          $scope.errorMessage = "Inavlid Email ID or Password";
-        }
-      });
-    }
-  }`
-
 
 ***
 
