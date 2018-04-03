@@ -73,6 +73,9 @@ Please find the screen shot below:
 Below screen shot represents the user data stored once entered in the registration page.                
 ![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%205/Documentation/mlab%20user%20credentials.PNG)
 
+Attached the screenshot of sandbox MongoDB deployment.
+![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%205/Documentation/mlab%20deployment.PNG)
+
 
 ***
 
@@ -130,17 +133,24 @@ On click of continue and successful login credentials the below success page is 
 ![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%205/Documentation/paypal%20sucess%20html.PNG)
 
 Adding the screenshots of developers.paypal account Creation and credentials.                                        
+
+![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%205/Documentation/install%20paypal.PNG)                                      
+
 ![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%205/Documentation/paypal%20generated%20api.PNG)
 
 ![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%205/Documentation/paypal%20sandbox.PNG)
 
 ![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%205/Documentation/initial%20sandbox%20screen.PNG)
 
-**Responsibilities**                                                                                     
-Team member1: Worked on Requirements            
-Team member2: Worked on Requirements                      
-                                                               
 
+***
+
+
+**Responsibilities**                                                                                     
+Team member 1: Worked on Requirements 1, 3            
+Team member 2: Worked on Requirements 2, 4                 
+                                                               
 **References:**                                         
 ICP 8                                             
 ICP 9                                                                       
+https://www.youtube.com/watch?v=7k03jobKGXM
