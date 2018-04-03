@@ -65,7 +65,6 @@ Code Snippet:
 `$scope.login = function(loginForm){
     localStorage.setItem('myVal',true);
     console.log(loginForm);
-    
     if(loginForm == undefined){
       $scope.errorMessage = "Inavlid Email ID or Password";
     }else{
