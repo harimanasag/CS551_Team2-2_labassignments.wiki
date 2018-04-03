@@ -113,6 +113,17 @@ If there is a mismatch in the recipe name then the following popup appears.
 
 ***
 
+**Task 4:**
+Node Module:                                                                                                                                                           
+**Use at least one useful node module related to your project**                                                    
+
+We have implemented PayPal for payment gateway for purchase of recipe book.                                     
+![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%205/Documentation/homepage.PNG)
+
+On click on Buy now for $25, the page is directed to paypal page.                                              
+![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%205/Documentation/papypoal%20successful%20login.PNG)
+
+![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%205/Documentation/paypal%20sucess%20html.PNG)
 
 **Responsibilities**                                                                                     
 Team member1: Worked on Requirements            
