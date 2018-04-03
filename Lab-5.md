@@ -56,7 +56,8 @@ Please find the screen shot below:
 ***
 
 **Task 2**
-Database
+Database:                                                                    
+**Create MongoDB collections related to your project. For example: storing user details/results etc. to demonstrate create/update/delete operations**
 
 Created a account in mLab and generated a sandbox in which created two collection naming userCredentials and recipedetails.                                                             
 
@@ -76,6 +77,8 @@ Below screen shot represents the user data stored once entered in the registrati
 ***
 
 **Task 3**
+Home page:                                                                           
+**Use custom REST services for CRUD operation in MongoDB for one of the use casesrelated to your project**
 
 
 **Responsibilities**                                                                                     
