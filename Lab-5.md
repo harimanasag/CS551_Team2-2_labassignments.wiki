@@ -66,7 +66,7 @@ Please find the screen shots below:
 
 ![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%205/Documentation/mlab%20collections.PNG)
 
-Once the details are added from the home page, the data is saved in the recipedetails.                                 
+Once the details are added from the home page, the data is saved in the recipeDetails.                                 
 Please find the screen shot below:                                   
 ![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%205/Documentation/mlab%20recipedetails.PNG)
 
@@ -78,7 +78,29 @@ Below screen shot represents the user data stored once entered in the registrati
 
 **Task 3**                                                                  
 Home page:                                                                           
-**Use custom REST services for CRUD operation in MongoDB for one of the use casesrelated to your project**
+**Use custom REST services for CRUD operation in MongoDB for one of the use casesrelated to your project**     
+
+We have used adamam recipe API related to our peoject and performed CRUD operations respectively.
+
+Please find the screen shots below:                                
+**Home Page:**                                                                         
+![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%205/Documentation/homepage.PNG)
+
+Add any recipe name name under the Add Recipe to DB.                                   
+![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%205/Documentation/add.PNG)  
+
+On click ADD button following popup appears and the data is inserted into Mlab.
+![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%205/Documentation/Add%20popup.PNG)                      
+
+Data is stored into the recipeDetails collections as displayed below:
+![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%205/Documentation/mlab%20recipedetails.PNG)
+
+Once the data is stored in the data base we can retrieve the data i.e, recipe details ( only the once added into the database)                                                                       
+Please find the screen shot below:                                                 
+![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%205/Documentation/Fetch%20data.PNG)
+
+If the entered recipe name is not matched with the stored name then the following popup appears.
+![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%205/Documentation/delete%20error.PNG)
 
 
 **Responsibilities**                                                                                     
