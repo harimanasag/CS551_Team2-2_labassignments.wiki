@@ -83,6 +83,7 @@ In Personal-> overview page we can view the build code and can open the app. Scr
 ![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%206/Documentation/heroku%202.PNG)
 
 On click of open app, deployed webpage is displayed as follows. 
+Link : `https://thawing-reaches-19031.herokuapp.com/`
 
 ![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%206/Documentation/web%20page.PNG)
 
