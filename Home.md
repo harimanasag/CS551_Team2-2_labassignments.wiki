@@ -15,4 +15,7 @@ https://github.com/harimanasag/CS551_Team2-2_labassignments/wiki/Lab-4
 Lab 5 WIKI:                                                                   
 https://github.com/harimanasag/CS551_Team2-2_labassignments/wiki/Lab-5
 
+Lab 6 WIKI:                                                                           
+https://github.com/harimanasag/CS551_Team2-2_labassignments/wiki/Lab-6
+
 
