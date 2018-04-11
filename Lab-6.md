@@ -63,9 +63,6 @@ please find the screen shots below:
 ![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%206/Documentation/git%20commit%20am.PNG)
 
 
-![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%206/Documentation/heroku%20create.PNG)
-
-
 Once the code is pushed to the cloud, we can access the webpage from the dashboard or with the url generated.
 
 Please find the screenshot below:                                                          
