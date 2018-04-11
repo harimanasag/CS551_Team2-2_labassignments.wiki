@@ -51,7 +51,7 @@ Used the following command for deploying the Heroku Application.
 
 `heroku create`
 
-`git push --set-upstream https://git.heroku.com/blooming-meadow-33075.git master`
+`git push --set-upstream https://git.heroku.com/thawing-reaches-19031.git master`
 
 please find the screen shots below:
 ![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%206/Documentation/git%20init.PNG)
@@ -66,24 +66,41 @@ please find the screen shots below:
 ![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%206/Documentation/heroku%20create.PNG)
 
 
+Once the code is pushed to the cloud, we can access the webpage from the dashboard or with the url generated.
+
+Please find the screenshot below:                                                          
+
 ![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%206/Documentation/git%20push.PNG)
 
 
 ![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%206/Documentation/git%20push%202.PNG)
 
-Once the code is pushed to the could, we can access the webpage from the dashboard or with the url generated.
-
-Please find the sreenshot below:
-
 
 As displayed above, build is successfully built.
 
+Opened heroku web page to check for build app. Screenshot is attached below.                        
 
+![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%206/Documentation/heroku%201.PNG)
 
+In Personal-> overview page we can view the build code and can open the app. Screenshot displayed below: 
+![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%206/Documentation/heroku%202.PNG)
 
-**Responsibilities**                                                                                     
-Team member 1: Worked on Requirements 1, 3            
-Team member 2: Worked on Requirements 2, 4                 
+On click of open app, deployed webpage is displayed as follows. 
+
+![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%206/Documentation/web%20page.PNG)
+
+Home Page:
+![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%206/Documentation/home%20page.PNG)
+
+About Page:
+![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%206/Documentation/about%20page.PNG)
+
+Contact Page:
+![](https://github.com/harimanasag/CS551_Team2-2_labassignments/blob/master/Lab%206/Documentation/contact%20page.PNG)
+
+**Responsibilities**                                                                                                                                
+Team member 1: Worked on Requirement on respective systems                                            
+Team member 2: Worked on Requirement on respective systems                                                                      
                                                                
-**References:**                                         
+**References:**                                                          
 ICP 10
