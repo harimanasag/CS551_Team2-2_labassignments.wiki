@@ -47,7 +47,7 @@ Used the following command for deploying the Heroku Application.
 
 `git add .`                                                                           
     
-`git commit -am "icp10"`
+`git commit -am "lab6"`
 
 `heroku create`
 
